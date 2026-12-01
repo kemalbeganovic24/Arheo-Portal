@@ -1,6 +1,6 @@
 # Arheo Portal
 
-Interaktivna mapa arheoloških nalazišta na području općine Vitez — prahistorijske gradine, rimska naselja,
+Interaktivna mapa arheoloških nalazišta na području općine Vitez, prahistorijske gradine, rimska naselja,
 stećci i 3D modeli nalaza.
 
 Autori: **Suana Hurem** (arheologija) i **Kemal Beganović** (razvoj).
