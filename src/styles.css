@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Space+Mono:wght@400;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Paleta prati logo: antičko zlato na tamnoj podlozi + topli "pergament" ton */
+@layer base {
+    :root {
+        --background: 40 33% 97%;
+        --foreground: 30 15% 10%;
+        --card: 40 40% 99%;
+        --card-foreground: 30 15% 10%;
+        --primary: 38 58% 36%;
+        --primary-foreground: 40 40% 98%;
+        --secondary: 38 28% 91%;
+        --secondary-foreground: 30 15% 15%;
+        --muted: 38 25% 93%;
+        --muted-foreground: 30 9% 38%;
+        --accent: 38 40% 88%;
+        --accent-foreground: 30 15% 12%;
+        --gold: 42 62% 58%;
+        --ink: 30 12% 8%;
+        --border: 36 22% 85%;
+        --input: 36 22% 85%;
+        --ring: 38 58% 36%;
+        --radius: 0.75rem;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-background text-foreground font-sans antialiased;
+    }
+
+    ::selection {
+        background: hsl(var(--gold) / 0.35);
+    }
+
+    :focus-visible {
+        outline: 2px solid hsl(var(--ring));
+        outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+    }
+}
+
+@layer utilities {
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    /* suptilna tekstura "papira" bez vanjskih slika */
+    .bg-grain {
+        background-image: radial-gradient(hsl(var(--foreground) / 0.06) 1px, transparent 1px);
+        background-size: 4px 4px;
+    }
+    .text-balance {
+        text-wrap: balance;
+    }
+}
+
+/* maptalks: uklanja default plavi okvir info prozora */
+.maptalks-attribution {
+    font-size: 10px !important;
+}

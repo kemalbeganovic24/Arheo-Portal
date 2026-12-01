@@ -1,0 +1,16 @@
+{
+  "short_name": "Arheo Portal",
+  "name": "Arheo Portal — arheološka nalazišta Viteza",
+  "lang": "bs",
+  "icons": [
+    {
+      "src": "logoarheo.png",
+      "type": "image/png",
+      "sizes": "254x254"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a1612",
+  "background_color": "#faf8f3"
+}
